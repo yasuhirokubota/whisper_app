@@ -13,8 +13,6 @@ npm -v
 
 ## 2. 依存パッケージのインストール（初回のみ）
 
-PowerShell でこのフォルダに移動してインストール:
-
 ```powershell
 cd "C:\Users\yasuh\OneDrive\デスクトップ\media_backup\whisper"
 npm install
@@ -39,4 +37,4 @@ npm run dev
 
 ## データの保存場所
 
-`whisper/data.json` に全データが保存されます。リセットしたい場合はこのファイルを削除してください。
+`data.json` に全データが保存されます。リセットしたい場合はこのファイルを削除してください。
